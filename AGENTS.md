@@ -78,6 +78,7 @@ Load each skill at the moment it applies, before the first tool call of that pha
 | Multi-track delegation needing specific model seats | `orchestrate-seats` (or `orchestrate`) |
 | Starting or resuming a cross-session handoff | `handoff` |
 | Inspecting or searching an external git repo URL | `box` |
+| Making a PR | `make-pr` |
 
 ## Subagents
 - Delegate liberally (`orchestrate-seats` when specific model seats matter, `orchestrate` for generic downshifting).

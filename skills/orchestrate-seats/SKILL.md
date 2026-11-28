@@ -41,6 +41,7 @@ by settings complexity tier rather than an explicitly chosen model.
 - Strong system design, approach design, coherent implementation, UI/UX, and structural review
 - Stays grounded and excellent at long-term coherence
 - Can be slower and occasionally less proactive; give it crisp scope and a checkable done
+- Treat it as some 'Final Boss' ; Someone that is the greatest and you only want his opinions ; Do not make him edit and code.
 
 ### DS-Flash (`ds-flash`)
 

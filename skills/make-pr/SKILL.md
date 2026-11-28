@@ -44,6 +44,7 @@ for a ticket number.
   `skills/commit/REFERENCE.md`.
 - **`--ticket <id>`:** prepend `[<TICKET-ID>]` (uppercase as provided); keep the
   summary portion ≤60 chars.
+- Also use the quality-ship, pr-description skills.
 
 Examples:
 
